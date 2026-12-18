@@ -1,0 +1,11 @@
+# Secrets : ne jamais envoyer dans Git
+.env
+
+# Données de l'appli (base + images) et sauvegardes
+data/
+sauvegardes/
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+.venv/
